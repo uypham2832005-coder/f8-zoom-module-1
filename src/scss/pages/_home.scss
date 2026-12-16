@@ -1,0 +1,12 @@
+@use "../variables" as vars;
+@use "../mixins" as *;
+body > * {
+    width: 100%;
+}
+.header {
+    padding-top: 6rem;
+    background-color: vars.$color-cream-light;
+    @include screen(md) {
+        padding-top: 4rem;
+    }
+}

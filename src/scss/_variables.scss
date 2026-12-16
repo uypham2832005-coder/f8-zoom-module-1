@@ -1,0 +1,32 @@
+$grid-breakpoints: (
+    xxl: 1400px, // mức 2 , chặn trên của xxl
+    xl: 1200px, // mức 3 , chặn trên của xl
+    lg: 992px, //mức 4 , chặn trên của lg
+    md: 768px, // mức 5 , chặn trên của md
+    sm: 576px, // mức 6 , chặn trên của sm
+    /*
+    * px
+    1400px
+    xxl px
+    1200px
+    xl px
+    992px
+    lg px
+    768px
+    md px
+    576px
+    sm px
+    */
+);
+
+$font-body: "Manrope", sans-serif;
+$font-heading: "Roboto Slab", serif;
+$color-cream-light: #f8ebc9;
+$color-slate-gray: #586863;
+$color-dark-slate: #0e1412;
+$color-forest-green: #017848;
+$color-warm-yellow: #fed464;
+$color-coral-orange: #fd6038;
+$color-pure-white: #ffffff;
+$highlight-color: #2afb01;
+$color-sage-gray: #beccc7;
