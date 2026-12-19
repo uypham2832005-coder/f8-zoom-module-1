@@ -1,0 +1,41 @@
+@use '../variables' as vars;
+.section-title {
+    &--center {
+        display: flex;
+        flex-flow: column;
+        justify-content: center;
+        align-items: center;
+    }
+    &__sub {
+        font-family: vars.$font-heading;
+        color: vars.$color-slate-gray;
+        font-weight: 400;
+        font-size: 1.8rem;
+        line-height: 3rem;
+        letter-spacing: 0%;
+    }
+    &__heading {
+        font-family: vars.$font-heading;
+        color: vars.$color-dark-slate;
+        font-weight: 700;
+        font-size: 4.2rem;
+        line-height: 5.2rem;
+        letter-spacing: 0%;
+    }
+    &__desc {
+        font-family: vars.$font-body;
+        color: vars.$color-slate-gray;
+        font-weight: 400;
+        font-size: 1.8rem;
+        line-height: 3rem;
+        letter-spacing: 0%;
+    }
+}
+
+.header-title {
+    .section-title {
+        &__heading {
+            width: 50rem;
+        }
+    }
+}

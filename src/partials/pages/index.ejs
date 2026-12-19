@@ -1,7 +1,16 @@
 <header class="header">
     <div class="container">
-        <div class="row">
-            <%- include('../layout/navbar.ejs') %>
-        </div>
+        <div class="row"><%- include('../layout/navbar.ejs') %></div>
     </div>
-</header> 
+    <!-- <a href="" class="btn--white btn">Get a Consultations</a> -->
+
+    <%- include('../components/section-title', {
+        subtitle: '#1 Law Firm in New York',
+        title: 'Where People Meets Personalized Support.',
+        desc: 'Where every injury is personal. We are a different kind of law firm. Let our small, passionate group of trial lawyers fight for your rights!',
+        customClass: 'header-title',
+        align: 'center'
+    }) %>
+    <a href="" class="btn--orange">Get a Consultations</a>
+
+</header>

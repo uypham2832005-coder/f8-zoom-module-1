@@ -1,18 +1,28 @@
-<%# Tham số: subtitle, title, desc, align ('left' | 'center') %>
-<%
-  const hasSub = typeof subtitle !== 'undefined' && subtitle;
-  const hasDesc = typeof desc !== 'undefined' && desc;
-  const alignClass = typeof align !== 'undefined' && align === 'center' ? 'section-title--center' : '';
+<%# tham số: 
+    subtitle
+    title
+    desc
+    align (left hoặc center)
+    customClass
 %>
 
-<div class="section-title <%= alignClass %>">
-  <% if (hasSub) { %>
-    <span class="section-title__sub"><%= subtitle %></span>
-  <% } %>
+<% 
+    const hasSub = typeof subtitle !== 'undefined' && subtitle 
+    const hasTitle = typeof title !== 'undefined' && title
+    const hasDesc = typeof desc !== 'undefined' && desc 
 
-  <h2 class="section-title__heading"><%= title %></h2>
+    const alignClass = typeof align !== 'undefined' && align === 'center' ? 'section-title--center' : '' 
+    const extraClass = typeof customClass !== 'undefined' && customClass ? customClass : ''
+    const fullClass = `section-title ${alignClass} ${extraClass}`
+%>
 
-  <% if (hasDesc) { %>
-    <p class="section-title__desc"><%= desc %></p>
-  <% } %>
+<div class="<%= fullClass %>">
+    <% if (hasSub) { %>
+        <span class="section-title__sub"><%= subtitle %></span>
+    <% } %>
+    <h2 class="section-title__heading"><%= hasTitle ? title : 'Hãy nhập title vào' %></h2>
+    <% if (hasDesc) { %>
+        <p class="section-title__desc"><%= desc %></p>
+    <% } %>
 </div>
+
