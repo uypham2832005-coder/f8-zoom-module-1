@@ -1,0 +1,32 @@
+@use "../variables" as vars;
+
+%btn-base {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 24.2rem;
+    height: 6rem;
+
+    font-weight: 600;
+    font-size: 1.8rem;
+    line-height: 3rem;
+    letter-spacing: 0%;
+    text-align: center;
+}
+.btn {
+    &--orange {
+        @extend %btn-base;
+        background-color: vars.$color-coral-orange;
+        color: vars.$color-pure-white;
+    }
+    &--black {
+        @extend %btn-base;
+        background-color: vars.$color-dark-slate;
+        color: vars.$color-pure-white;
+    }
+    &--white {
+        @extend %btn-base;
+        background-color: vars.$color-pure-white;
+        color: vars.$color-dark-slate;
+    }
+}

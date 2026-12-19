@@ -1,0 +1,18 @@
+<%# Tham số: subtitle, title, desc, align ('left' | 'center') %>
+<%
+  const hasSub = typeof subtitle !== 'undefined' && subtitle;
+  const hasDesc = typeof desc !== 'undefined' && desc;
+  const alignClass = typeof align !== 'undefined' && align === 'center' ? 'section-title--center' : '';
+%>
+
+<div class="section-title <%= alignClass %>">
+  <% if (hasSub) { %>
+    <span class="section-title__sub"><%= subtitle %></span>
+  <% } %>
+
+  <h2 class="section-title__heading"><%= title %></h2>
+
+  <% if (hasDesc) { %>
+    <p class="section-title__desc"><%= desc %></p>
+  <% } %>
+</div>
