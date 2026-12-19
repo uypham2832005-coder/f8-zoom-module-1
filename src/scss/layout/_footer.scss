@@ -1,0 +1,46 @@
+@use "../variables" as vars;
+.footer {
+    background-color: vars.$color-dark-slate;
+    overflow: hidden;
+    &__top {
+        padding-top: 10rem;
+        padding-bottom: 5rem;
+        display: flex;
+        justify-content: space-between;
+        gap: 2rem;
+        color: vars.$color-pure-white;
+    }
+    &__col {
+        display: flex;
+        flex-flow: column;
+        gap: 2.5rem;
+    }
+    &__heading {
+        font-weight: 700;
+        font-size: 2rem;
+        line-height: 3rem;
+        letter-spacing: 0%;
+    }
+    &__content {
+        color: vars.$color-sage-gray;
+        li {
+            margin-bottom: 2rem;
+            font-weight: 400;
+            font-size: 1.6rem;
+            line-height: 2.8rem;
+            letter-spacing: 0%;
+        }
+    }
+    &__info {
+        p {
+            margin-bottom: 1rem;
+        }
+    }
+    &__map-iframe {
+        width: 50rem;
+        height: 27rem;
+        border-radius: 0.8rem;
+    }
+
+    
+}
