@@ -12,5 +12,32 @@
         align: 'center'
     }) %>
     <a href="" class="btn--orange">Get a Consultations</a>
+    <div class="container">
+        <%- include('../components/blog-cards', {
+            items: [
+                {
+                    image: '../../img/blog/home__blog/image1.png',
+                    avatar: '../../img/blog/avatar.png',
+                    name: 'Mitchell Starc',
+                    role: 'Attorney at Law',
+                    title: '5 Key Rules of Law in Our Society Must Know in 2022',
+                },
+                {
+                    image: '../../img/blog/home__blog/image2.png',
+                    avatar: '../../img/blog/avatar.png',
+                    name: 'Mitchell Starc',
+                    role: 'Attorney at Law',
+                    title: '5 Key Rules of Law in Our Society Must Know in 2022',
+                },
+                {
+                    image: '../../img/blog/home__blog/image3.png',
+                    avatar: '../../img/blog/avatar.png',
+                    name: 'Mitchell Starc',
+                    role: 'Attorney at Law',
+                    title: '5 Key Rules of Law in Our Society Must Know in 2022',
+                }
+            ]
+        }) %>
+    </div>
 
 </header>

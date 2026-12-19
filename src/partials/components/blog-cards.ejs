@@ -1,0 +1,45 @@
+<%# 
+  items: [
+    {
+      image: '',
+      avatar: '',
+      name: '',
+      role: '',
+      title: '',
+      btnHref: ''
+    }
+  ]
+%>
+<%
+  const list = typeof items !== 'undefined' && Array.isArray(items) ? items : [];
+%>
+
+<div class="row">
+  <% list.forEach(item => { %>
+    <div class="col-4 col-sm-12">
+      <article class="blog-card">
+        <figure class="blog-card__media img-wrap">
+            <img src="<%= item.image %>" alt="<%= item.title %>" class="card__img img-fit" />
+        </figure>
+
+        <div class="blog-card__body">
+          <div class="blog-card__author">
+            <div class="blog-card__avatar-wrap img-wrap">
+                <img src="<%= item.avatar %>" alt="<%= item.name %>" class="card__avatar img-fit" />
+            </div>
+            <div class="blog-card__author-info">
+              <div class="name"><%= item.name %></div>
+              <div class="role"><%= item.role %></div>
+            </div>
+          </div>
+
+          <h3 class="blog-card__title"><%= item.title %></h3>
+
+          <a class="blog-card__btn" href="<%= item.btnHref || '#!' %>">
+            <%= 'Learn More' %>
+          </a>
+        </div>
+      </article>
+    </div>
+  <% }) %>
+</div>

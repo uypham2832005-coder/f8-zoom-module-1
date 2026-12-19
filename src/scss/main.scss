@@ -1,5 +1,6 @@
 @use "./reset";
-
+// Helper
+@use "./helpers";
 // Layout
 @use "./layout/grid";
 @use "./layout/navbar";
@@ -11,6 +12,7 @@
 // Components
 @use "./components/buttons";
 @use "./components/section-title";
+@use "./components/blog-cards";
 // Variables
 @use "./variables" as vars;
 

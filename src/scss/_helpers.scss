@@ -1,0 +1,15 @@
+// 1. Class cho thẻ cha bọc ảnh
+.img-wrap {
+  width: 100%;
+  overflow: hidden;
+  display: block; // phòng hờ nếu gắn vào thẻ <a> hoặc <span>
+}
+
+// 2. Class cho thẻ <img> bên trong
+.img-fit {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}

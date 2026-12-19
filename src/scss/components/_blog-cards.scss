@@ -1,0 +1,57 @@
+@use '../variables' as vars;
+
+.blog-card {
+    display: flex;
+    flex-flow: column;
+    gap: 2rem;
+    &__media {
+        aspect-ratio: 1 / 1;
+    }
+    &__avatar-wrap {
+        aspect-ratio: 1 / 1;
+        border-radius: 50%;
+        width: 8rem;
+    }
+    &__author {
+        display: flex;
+        gap: 2rem;
+        &-info {
+            display: flex;
+            flex-flow: column;
+            justify-content: center;
+            .name {
+                font-weight: 600;
+                font-size: 1.8rem;
+                line-height: 3rem;
+                letter-spacing: 0%;
+            }
+            .role {
+                font-weight: 400;
+                font-size: 1.6rem;
+                line-height: 2.8rem;
+                letter-spacing: 0%;
+            }
+        }
+    }
+    &__title {
+        font-weight: 700;
+        font-size: 2.2rem;
+        line-height: 3.2rem;
+        letter-spacing: 0%;
+    }
+    &__btn {
+        font-weight: 600;
+        font-size: 1.8rem;
+        line-height: 3rem;
+        letter-spacing: 0%;
+    }
+}
+
+.row {
+    .col-4:nth-of-type(3n + 1) {
+        .blog-card__btn {
+            color: vars.$color-coral-orange;
+        }
+    }
+}
+
